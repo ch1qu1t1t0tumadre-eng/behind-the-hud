@@ -32,13 +32,13 @@ Los vídeos 001–003 los programó el dueño a mano en Studio: revisa allí sus
 | 2026-11-29 | 20:00 | 013r | Silent Hill's Fog Was Hiding Something 🌫️ (rehecho) | programado · ii-BXBKOF1Q (v2: subtítulos legibles + aviso SUBSCRIBE; -e8JeG2RwSQ en privado) · miniatura PENDIENTE (media/013r_v2.jpg) · Gaming Lies You Believed |
 | 2026-11-27 | 22:00 | 015-L | 3 GTA 6 Facts You Didn't Know (Part 3) 🤯 (formato lista) | público · OKrxNy3Uv9A · miniatura ✓ · GTA 6 Facts You Didn't Know |
 | 2026-11-28 | 22:00 | 016 | Minecraft's Creeper Was Meant To Be A Pig 🐷 | programado · gU9Hd59MtYk · miniatura ✓ · Gaming Lies You Believed |
-| 2026-11-29 | 22:00 | 017-L | 3 Pokémon Facts You Didn't Know ⚡ (formato lista) | programado · _tmpW_s9znU · miniatura PENDIENTE (media/017.jpg) · Gaming Facts You Didn't Know |
+| 2026-11-29 | 22:00 | 017-L | Pikachu Wasn't Supposed To Be The Face Of Pokémon ⚡ (formato lista; título cambiado el 28/11) | programado · _tmpW_s9znU · miniatura PENDIENTE (media/017.jpg) · Gaming Facts You Didn't Know |
 | 2026-11-30 | 20:00 | 018 | Mario Wasn't Called Mario At First 🍄 | programado · im-A183mcP0 · miniatura PENDIENTE (media/018.jpg) · Gaming Lies You Believed |
-| 2026-11-30 | 22:00 | 019-L | Fortnite Was Made In 2 Months? 3 Facts 🏗️ (formato lista) | programado · mXHnfq9YRdo · miniatura PENDIENTE (media/019.jpg) · Gaming Facts You Didn't Know |
+| 2026-11-30 | 22:00 | 019-L | Fortnite Battle Royale Was Made In 2 Months 🏗️ (formato lista; título cambiado el 28/11) | programado · mXHnfq9YRdo · miniatura ✓ (28/11) · Gaming Facts You Didn't Know |
 | 2026-12-01 | 20:00 | 020 | Among Us Almost Died Before Anyone Played It 🚀 | programado · tmRB2nXn3fE · miniatura PENDIENTE (media/020.jpg) · Gaming Lies You Believed |
-| 2026-12-01 | 22:00 | 021-L | 3 Minecraft Facts You Didn't Know 🤯 (formato lista; antes «A Cat Voiced Minecraft's Creepiest Monster») | PENDIENTE DE SUBIR (límite diario también el 27/11) · media/021.mp4 + media/021.jpg · metadatos en metadatos/021.json · Minecraft Facts You Didn't Know |
+| 2026-12-01 | 22:00 | 021-L | Minecraft's Creepiest Monster Is Voiced By A Cat 🐱 (formato lista) | PENDIENTE DE SUBIR (límite diario el 26 y 27/11; error al crear el enlace el 28/11) · media/021.mp4 + media/021.jpg · metadatos en metadatos/021.json · Gaming Facts You Didn't Know |
 | 2026-12-02 | 20:00 | 022 | Sonic Was Almost A Rabbit 🐰 | PENDIENTE DE SUBIR (límite diario 27/11) · media/022.mp4 + media/022.jpg · metadatos/022.json · Gaming Lies You Believed |
-| 2026-12-02 | 22:00 | 023-L | 3 Mario Facts You Didn't Know 🤯 (formato lista) | PENDIENTE DE SUBIR (límite diario 27/11) · media/023.mp4 + media/023.jpg · metadatos/023.json · Mario Facts You Didn't Know |
+| 2026-12-02 | 22:00 | 023-L | Bowser Was Supposed To Be An Ox 🐂 (formato lista) | PENDIENTE DE SUBIR (límite diario 27/11) · media/023.mp4 + media/023.jpg · metadatos/023.json · Gaming Facts You Didn't Know |
 
 Huecos libres: 20:00 y 22:00 del 3/12 en adelante.
 

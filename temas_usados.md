@@ -36,3 +36,14 @@ Pendientes de publicar cuando sean públicos: 011r (26/11 20:00) "Have you ever 
 ## Comentarios del canal (27/11/2026)
 Publicados (sin fijar, YouTube pide la verificación única): 011r QY41IWk1Ju8 "Have you ever dropped your Game Boy? 👇"; 014-L TAl-hNtK30w "Which GTA 6 fact surprised you most? 👇".
 Pendientes cuando sean públicos: 012r (27/11 20:00), 015-L (27/11 22:00), 010r y 016 (28/11), 013r y 017-L (29/11), 018 y 019-L (30/11), 020 (1/12), 021-L, 022, 023-L (ver tabla).
+
+## Comentarios para compartir (28/11/2026, experimento de RENDIMIENTO.md)
+Sustituyen a los pendientes anteriores. Publicarlos desde @BehindtheHUD-c1n en cuanto cada Short sea público (y fijarlos cuando la cuenta esté verificada):
+- 010r Street Fighter (28/11 20:00): "Send this to the friend who always spams combos 👊👇"
+- 016 Creeper (28/11 22:00): "Send this to the friend who always gets blown up by Creepers 🐷👇"
+- 013r Silent Hill (29/11 20:00): "Send this to the friend who still can't play Silent Hill alone 🌫️👇"
+- 017-L Pokémon (29/11 22:00): "Send this to a friend who thinks Pikachu was always the plan ⚡👇"
+- 018 Mario (30/11 20:00): "Send this to a Mario fan who didn't know this 🍄👇"
+- 019-L Fortnite (30/11 22:00): "Send this to your Fortnite squad 🏗️👇"
+- 020 Among Us (1/12 20:00): "Send this to your Among Us crew. Who's the impostor? 🚀👇"
+- 021-L Minecraft (1/12 22:00), 022 Sonic y 023-L Bowser (2/12): ver el campo "comment" de metadatos/02X.json

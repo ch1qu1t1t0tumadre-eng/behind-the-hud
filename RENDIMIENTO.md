@@ -45,5 +45,9 @@ Media del canal: 53,6 % se quedaron viendo · 73 % medio visto · 94 % de visita
 - Ganchos de «X was almost Y» con franquicias de chavales de 13–17 años (Sonic, Mario, Minecraft, Pokémon, Fortnite, Roblox): compararlos con los retro.
 - Formato lista frente a historia, a igualdad de franquicia (Minecraft 016 historia frente a 021 lista).
 
+## Experimentos en marcha (desde el 28/11/2026)
+- **Títulos en afirmación con el nombre delante** también en las listas: Pokémon (29/11) → «Pikachu Wasn't Supposed To Be The Face Of Pokémon», Fortnite (30/11) → «Fortnite Battle Royale Was Made In 2 Months», Minecraft (1/12) → «Minecraft's Creepiest Monster Is Voiced By A Cat», Mario lista (2/12) → «Bowser Was Supposed To Be An Ox». Control: listas de GTA 6 con título «3 … Facts You Didn't Know».
+- **Comentario para compartir** («Send this to…») en todos los que se publican desde el 28/11. Control: compartidos de antes (1 en total). Medir el 5/12.
+
 ## Historial de análisis
 - 28/11/2026: primer análisis (13 públicos). Fórmula ganadora, umbral de retención, pausa de GTA 6.
