@@ -26,11 +26,11 @@ Los vídeos 001–003 los programó el dueño a mano en Studio: revisa allí sus
 | 2026-11-25 | 20:00 | 008r | PlayStation Was Almost A Nintendo 🎮 (rehecho, reglas de retención) | público · RoTBxwYy_WI (v2: subtítulos legibles + aviso SUBSCRIBE; sustituye a Vto9SK9s0IU) · miniatura ✓ · Gaming Lies You Believed |
 | 2026-11-25 | 22:00 | 009-L | 3 GTA 6 Facts You Didn't Know 🤯 (formato lista) | público · yw_zMt4LssI (v2: subtítulos legibles + aviso SUBSCRIBE; sustituye a xDxyNE7Jj_8) · miniatura ✓ · GTA 6 Facts You Didn't Know |
 | 2026-11-26 | 20:00 | 011r | This Game Boy Survived A Bomb 💥 (rehecho) | programado · QY41IWk1Ju8 · miniatura ✓ · Gaming Lies You Believed |
-| 2026-11-26 | 22:00 | 014-L | 3 GTA 6 Facts You Didn't Know (Part 2) 🤯 (formato lista) | programado · TAl-hNtK30w (v2: subtítulos legibles + aviso SUBSCRIBE; bxLgypPJP4Y en privado) · miniatura ✓ · GTA 6 Facts You Didn't Know |
+| 2026-11-26 | 22:00 | 014-L | 3 GTA 6 Facts You Didn't Know (Part 2) 🤯 (formato lista) | público · TAl-hNtK30w (v2: subtítulos legibles + aviso SUBSCRIBE; bxLgypPJP4Y en privado) · miniatura ✓ · GTA 6 Facts You Didn't Know |
 | 2026-11-27 | 20:00 | 012r | Zelda Exists Because Of A Cave 🏮 (rehecho) | programado · RKU9dNiTtHQ (v2: subtítulos legibles + aviso SUBSCRIBE; _QGFR-bj7Yk en privado) · miniatura PENDIENTE (media/012r_v2.jpg) · Gaming Lies You Believed |
 | 2026-11-28 | 20:00 | 010r | Street Fighter Combos Were A Bug 👊 (rehecho) | programado · oO9S4ctuizk (v2: subtítulos legibles + aviso SUBSCRIBE; ZAyo9iP5H28 en privado) · miniatura PENDIENTE (media/010r_v2.jpg) · Gaming Lies You Believed |
 | 2026-11-29 | 20:00 | 013r | Silent Hill's Fog Was Hiding Something 🌫️ (rehecho) | programado · ii-BXBKOF1Q (v2: subtítulos legibles + aviso SUBSCRIBE; -e8JeG2RwSQ en privado) · miniatura PENDIENTE (media/013r_v2.jpg) · Gaming Lies You Believed |
-| 2026-11-27 | 22:00 | 015-L | 3 GTA 6 Facts You Didn't Know (Part 3) 🤯 (formato lista) | programado · OKrxNy3Uv9A · miniatura ✓ · GTA 6 Facts You Didn't Know |
+| 2026-11-27 | 22:00 | 015-L | 3 GTA 6 Facts You Didn't Know (Part 3) 🤯 (formato lista) | público · OKrxNy3Uv9A · miniatura ✓ · GTA 6 Facts You Didn't Know |
 | 2026-11-28 | 22:00 | 016 | Minecraft's Creeper Was Meant To Be A Pig 🐷 | programado · gU9Hd59MtYk · miniatura ✓ · Gaming Lies You Believed |
 | 2026-11-29 | 22:00 | 017-L | 3 Pokémon Facts You Didn't Know ⚡ (formato lista) | programado · _tmpW_s9znU · miniatura PENDIENTE (media/017.jpg) · Gaming Facts You Didn't Know |
 | 2026-11-30 | 20:00 | 018 | Mario Wasn't Called Mario At First 🍄 | programado · im-A183mcP0 · miniatura PENDIENTE (media/018.jpg) · Gaming Lies You Believed |
