@@ -1,0 +1,49 @@
+# Rendimiento de los Shorts: qué funciona en Behind the HUD
+
+Lo actualiza la skill `behind-the-hud-mejora-viral` con los datos de YouTube Studio. **Léelo antes de elegir tema, gancho y título** (paso 2 de INSTRUCCIONES.md).
+Cada regla lleva su evidencia y su confianza. Regla con menos de 3 vídeos detrás = **hipótesis**, no ley.
+
+## Último análisis: 28/11/2026 (28 días, 13 Shorts públicos)
+
+Datos en `metadatos/rendimiento/2026-11-28.csv`.
+
+| Short | Visitas | Se quedaron viendo | % medio visto | Me gusta | Subs |
+|---|---|---|---|---|---|
+| Pac-Man Wasn't Called Pac-Man At First | 2.210 | 59,5 % | 80 % | 35 (1,6 %) | +3 |
+| Nintendo Is 137 Years Old. It Didn't Start With Games | 1.371 | 47,9 % | 59 % | 16 (1,2 %) | +1 |
+| The Konami Code Exists Because He Couldn't Win | 1.337 | 57,9 % | 77 % | 19 (1,4 %) | +1 |
+| This Game Boy Survived A Bomb | 1.214 | 53,0 % | 77 % | 15 (1,2 %) | +2 |
+| PlayStation Was Almost A Nintendo | 1.201 | 47,8 % | 100 % | 27 (2,2 %) | +4 |
+| Zelda Exists Because Of A Cave | 1.151 | 59,9 % | 55 % | 27 (2,3 %) | +1 |
+| Why Did Atari Bury E.T. In The Desert? | 841 | 49,5 % | 62 % | 15 (1,8 %) | +1 |
+| Why Didn't Tetris Make Its Creator Rich? | 210 | 34,7 % | 52 % | 4 | +1 |
+| The First Easter Egg Was A Programmer's Revenge | 24 | (sin feed) | 81 % | 2 | 0 |
+| Why Do Space Invaders Speed Up? (resubida) | 13 | (sin feed) | 66 % | 0 | 0 |
+| 3 GTA 6 Facts (Part 1 / 2 / 3) | 13 / 5 / 2 | (sin feed) | 27 / 43 / 5 % | 0 | 0 |
+
+Media del canal: 53,6 % se quedaron viendo · 73 % medio visto · 94 % de visitas desde el feed de Shorts · compartidos: 1 en total.
+
+## Fórmula ganadora (confianza alta, 6 de 6 vídeos con más de 1.100 visitas)
+1. **Marca o personaje que conoce todo el mundo + un origen que no se esperaba.** Nintendo, Pac-Man, Konami, Game Boy, PlayStation, Zelda. Una sola historia, no una lista.
+2. **El gancho es una afirmación rotunda con el nombre en la primera palabra.** «Pac-Man wasn't called Pac-Man», «The PlayStation was supposed to be a Nintendo», «Zelda exists because a kid was scared of a cave». Patrones que funcionan: *X wasn't called X* · *X was almost Y* · *X exists because Z* · *X survived Y*.
+3. **El título repite el gancho en forma de afirmación** (Title Case + emoji), no en forma de pregunta.
+
+## Umbrales (confianza media)
+- **Se quedaron viendo ≥ 48 %** → YouTube sigue enseñándolo. Tetris (34,7 %) se paró en 210.
+- **% medio visto ≥ 75 %** en los mejores. PlayStation llega al 100 % porque el bucle funciona: cuidar siempre la frase final que enlaza con el gancho.
+- Me gusta 1,2–2,3 % de las visitas. **Compartidos ≈ 0**: es la palanca que falta (ver hipótesis).
+
+## Qué NO funciona
+- **Dinero y ventas como gancho** (confianza media): Tetris «zero dollars» (34,7 % se quedaron) y todos los de ventas de GTA 6.
+- **GTA 6** (confianza alta, 7 subidas sin feed): en pausa hasta el 15/12/2026.
+- **Listas «3 facts» con Part 2/3** (confianza media): ningún vídeo de lista ha entrado en el feed todavía. Hay que medir Pokémon (29/11), Fortnite (30/11) y Minecraft (1/12) antes de decidir para juegos que no son GTA.
+- **Dos Shorts a la misma hora o resubir el mismo vídeo** (confianza media): Easter egg y Space Invaders (los dos el 21/11 a las 20:00; el segundo, resubida) se quedaron sin feed aunque retenían bien.
+- **Títulos con pregunta** (hipótesis): E.T. 841, Tetris 210, Space Invaders 13 frente a ~1.200 de media de los afirmativos. Ojo: eran también los primeros vídeos del canal.
+
+## Hipótesis para probar en los próximos vídeos
+- Pregunta en pantalla al final para provocar compartidos y comentarios («Tag a friend who still thinks…», solo en pantalla, nunca en la voz).
+- Ganchos de «X was almost Y» con franquicias de chavales de 13–17 años (Sonic, Mario, Minecraft, Pokémon, Fortnite, Roblox): compararlos con los retro.
+- Formato lista frente a historia, a igualdad de franquicia (Minecraft 016 historia frente a 021 lista).
+
+## Historial de análisis
+- 28/11/2026: primer análisis (13 públicos). Fórmula ganadora, umbral de retención, pausa de GTA 6.
