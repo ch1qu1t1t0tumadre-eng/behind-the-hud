@@ -3,7 +3,23 @@
 Lo actualiza la skill `behind-the-hud-mejora-viral` con los datos de YouTube Studio. **Léelo antes de elegir tema, gancho y título** (paso 2 de INSTRUCCIONES.md).
 Cada regla lleva su evidencia y su confianza. Regla con menos de 3 vídeos detrás = **hipótesis**, no ley.
 
-## Último análisis: 28/11/2026 (28 días, 13 Shorts públicos)
+## Último análisis: 14/12/2026 (22 Shorts públicos, todos con más de 10 días)
+
+Datos en `metadatos/rendimiento/2026-12-14.csv` (Studio, vida útil). Media del canal: 53,3 % se quedaron viendo · 73,8 % medio visto. No se publicó nada entre el 3 y el 14/12.
+
+### Lo nuevo de este análisis
+1. **Todos los Shorts de las 22:00 se quedaron sin feed (8 de 8, confianza alta en el hecho, causa mezclada).** GTA 6 Part 1/2/3 (14, 5, 4 visitas), Creeper (9), Pikachu (5), Fortnite (44), Minecraft gato (32). En cambio, 10 de 11 historias de las 20:00 desde el 22/11 pasaron de 1.100 visitas (Silent Hill: 463). Ojo: 7 de esos 8 eran listas, pero el Creeper (historia de Minecraft, 28/11 22:00) también se quedó en 9. Encaja con que YouTube solo prueba en el feed **un Short al día** de un canal pequeño, o con que 2 h de separación es poco. **Decisión del dueño pendiente**: volver a 1 Short al día a las 20:00 o probar el 2.º en otra hora (p. ej. 14:00 Madrid).
+2. **Formato lista: 0 de 7 con feed** (todas a las 22:00). Mientras no se pruebe una lista en el hueco de las 20:00, no hacer listas nuevas: las dos de hoy (024 Pokémon y 025 Roblox) son historias.
+3. **La fórmula ganadora se confirma (confianza alta, 11 vídeos)**: Zelda 1.840 (65,8 % se quedaron), Sonic 1.543, Street Fighter 1.532, Among Us 1.343, Mario 1.189… *X wasn't called X*, *X was almost Y*, *X exists because Z* con franquicia que conoce un chaval de 14 años.
+4. **Retener no basta si no hay reparto**: Pikachu 66,7 % y Minecraft gato 58,8 % se quedaron viendo, pero con 5 y 32 visitas: problema de reparto (hora/día), no de calidad.
+5. Silent Hill (463, 41,5 %) es la historia más floja: franquicia de terror de 1999, menos conocida para 13–17 años.
+
+### Experimentos para esta semana
+- **024 Pokémon (15/12 20:00)** frente a Mario/Sonic: misma plantilla *X wasn't called X* con franquicia teen.
+- **023-L Bowser (15/12 22:00)**: última lista; si se vuelve a quedar sin feed, confirma la regla del 2.º Short del día.
+- **025 Roblox (16/12 20:00)**: primera vez Roblox; el 16/12 22:00 se deja libre a propósito hasta que el dueño decida sobre el 2.º hueco.
+
+## Análisis anterior: 28/11/2026 (28 días, 13 Shorts públicos)
 
 Datos en `metadatos/rendimiento/2026-11-28.csv`.
 
@@ -50,4 +66,5 @@ Media del canal: 53,6 % se quedaron viendo · 73 % medio visto · 94 % de visita
 - **Comentario para compartir** («Send this to…») en todos los que se publican desde el 28/11. Control: compartidos de antes (1 en total). Medir el 5/12.
 
 ## Historial de análisis
+- 14/12/2026: 22 públicos. Todos los de las 22:00 sin feed (8/8); listas 0/7 con feed; fórmula de historia confirmada con 11 vídeos.
 - 28/11/2026: primer análisis (13 públicos). Fórmula ganadora, umbral de retención, pausa de GTA 6.

@@ -36,11 +36,15 @@ Los vídeos 001–003 los programó el dueño a mano en Studio: revisa allí sus
 | 2026-11-30 | 20:00 | 018 | Mario Wasn't Called Mario At First 🍄 | programado · im-A183mcP0 · miniatura PENDIENTE (media/018.jpg) · Gaming Lies You Believed |
 | 2026-11-30 | 22:00 | 019-L | Fortnite Battle Royale Was Made In 2 Months 🏗️ (formato lista; título cambiado el 28/11) | programado · mXHnfq9YRdo · miniatura ✓ (28/11) · Gaming Facts You Didn't Know |
 | 2026-12-01 | 20:00 | 020 | Among Us Almost Died Before Anyone Played It 🚀 | programado · tmRB2nXn3fE · miniatura PENDIENTE (media/020.jpg) · Gaming Lies You Believed |
-| 2026-12-01 | 22:00 | 021-L | Minecraft's Creepiest Monster Is Voiced By A Cat 🐱 (formato lista) | PENDIENTE DE SUBIR (límite diario el 26 y 27/11; error al crear el enlace el 28/11) · media/021.mp4 + media/021.jpg · metadatos en metadatos/021.json · Gaming Facts You Didn't Know |
-| 2026-12-02 | 20:00 | 022 | Sonic Was Almost A Rabbit 🐰 | PENDIENTE DE SUBIR (límite diario 27/11) · media/022.mp4 + media/022.jpg · metadatos/022.json · Gaming Lies You Believed |
-| 2026-12-02 | 22:00 | 023-L | Bowser Was Supposed To Be An Ox 🐂 (formato lista) | PENDIENTE DE SUBIR (límite diario 27/11) · media/023.mp4 + media/023.jpg · metadatos/023.json · Gaming Facts You Didn't Know |
+| 2026-12-01 | 22:00 | 021-L | Minecraft's Creepiest Monster Is Voiced By A Cat 🐱 (formato lista) | público · QTVerIl-sYE (visto en Studio el 14/12) · Gaming Facts You Didn't Know |
+| 2026-12-02 | 20:00 | 022 | Sonic Was Almost A Rabbit 🐰 | público · oQCBGiuBeXs (visto en Studio el 14/12) · Gaming Lies You Believed |
+| 2026-12-15 | 22:00 | 023-L | Bowser Was Supposed To Be An Ox 🐂 (formato lista; su hueco del 2/12 ya pasó) | PENDIENTE DE SUBIR (14/12: el PC del dueño se desconectó) · media/023.mp4 + media/023.jpg · metadatos/023.json · Gaming Facts You Didn't Know |
+| 2026-12-15 | 20:00 | 024 | Pokémon Wasn't Called Pokémon At First ⚡ | PENDIENTE DE SUBIR (14/12: el PC del dueño se desconectó) · media/024.mp4 + media/024.jpg · metadatos/024.json · Gaming Lies You Believed |
+| 2026-12-16 | 20:00 | 025 | Roblox Wasn't Called Roblox At First 🧱 | PENDIENTE DE SUBIR (14/12: el PC del dueño se desconectó) · media/025.mp4 + media/025.jpg · metadatos/025.json · Gaming Lies You Believed |
 
-Huecos libres: 20:00 y 22:00 del 3/12 en adelante.
+Huecos libres: del 3/12 al 14/12 no se publicó nada. Reservados para los pendientes: 15/12 20:00 (024), 15/12 22:00 (023-L), 16/12 20:00 (025). Libres: 16/12 22:00 y del 17/12 en adelante. Si la subida se hace después de esas horas, usa los siguientes huecos libres en el mismo orden (024, 023-L, 025).
 
 **27/11/2026**: Studio sigue pidiendo la «verificación única» (miniaturas, fijar comentarios) y muestra «Límite diario de subida alcanzado». Siguen PENDIENTES las miniaturas de 012r, 010r, 013r, 017, 018, 019 y 020 y la subida de 021-L, 022 y 023-L (en ese orden en la próxima ejecución). Metadatos de los pendientes en `metadatos/<id>.json` (la carpeta trabajo/ no se sube a git).
 Lista nueva (26/11): «Gaming Facts You Didn't Know» para los formatos lista que no son de GTA 6.
+
+**14/12/2026**: 021-L y 022 ya estaban públicos (subidos fuera de las ejecuciones; no constaba en el repo). Miniaturas PENDIENTES de 012r, 010r, 013r, 017, 018 y 020: sin comprobar (el PC se desconectó). Próxima ejecución, en este orden: subir 024, 023-L y 025 (media en la rama `media`), revisar las miniaturas pendientes y publicar los comentarios.

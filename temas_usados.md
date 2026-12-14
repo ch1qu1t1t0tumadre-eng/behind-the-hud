@@ -27,6 +27,8 @@
 
 | 2026-11-27 | 022 | Sonic casi fue un conejo: en 1990 Naoto Ohshima dibujó candidatos (conejo que agarraba con las orejas, perro, armadillo, hombre gordo con bigote en pijama); los votaron desconocidos en Central Park y ganó el erizo; el del bigote se convirtió en el Dr. Eggman (Vice, Den of Geek, Sonic Retro). PENDIENTE DE SUBIR, 2/12 20:00. Comentario: "Who's your favorite Sonic character? 👇" |
 | 2026-11-27 | 023-L | 3 Mario Facts (Part 1): bigote porque los píxeles no daban para boca y gorra porque el pelo era difícil de animar; nubes y arbustos de Super Mario Bros. son el mismo dibujo; Bowser era un buey (Rey Buey de Princess Iron Fan) hasta que Tezuka dijo que parecía una tortuga (Iwata Asks, Kotaku, Wikipedia). PENDIENTE DE SUBIR, 2/12 22:00. Comentario: "What's your favorite Mario game? 👇" |
+| 2026-12-14 | 024 | Pokémon no se llamaba Pokémon: Satoshi Tajiri lo propuso a Nintendo (~1990) como «Capsule Monsters» (máquinas gashapon); no pudo registrar la marca → «CapuMon» → «Pocket Monsters». Inspiración: su infancia coleccionando insectos en Machida (lo llamaban «Dr. Bug») y bichos cruzando el cable link de la Game Boy; ~6 años de desarrollo, Game Freak casi quiebra (TIME 1999, Bulbapedia, TechRaptor, Fandom). PENDIENTE DE SUBIR, 15/12 20:00. Comentario: "Send this to a Pokémon fan who didn't know this ⚡👇" |
+| 2026-12-14 | 025 | Roblox no se llamaba Roblox: primero Dynablox/DynaBlocks (2004, David Baszucki y Erik Cassel, que venían de Knowledge Revolution, software educativo de física «Interactive Physics»); Roblox = robots + blocks; lanzamiento público 2006 (TechCrunch, Beebom, esports.net, Sportskeeda). PENDIENTE DE SUBIR, 16/12 20:00. Comentario: "Send this to the friend who's been playing Roblox since the beginning 🧱👇" |
 
 ## Comentarios del canal (26/11/2026)
 Publicados desde @BehindtheHUD-c1n en los 9 Shorts públicos (Tetris, E.T., Space Invaders, Easter egg, Pac-Man, Konami, Nintendo, PlayStation, GTA 6 lista 1). **Sin fijar**: YouTube pide la «verificación única» (funciones avanzadas) para fijar comentarios; no se ha verificado. Cuando el dueño verifique la cuenta, fijar esos 9 y los siguientes.
@@ -47,3 +49,6 @@ Sustituyen a los pendientes anteriores. Publicarlos desde @BehindtheHUD-c1n en c
 - 019-L Fortnite (30/11 22:00): "Send this to your Fortnite squad 🏗️👇"
 - 020 Among Us (1/12 20:00): "Send this to your Among Us crew. Who's the impostor? 🚀👇"
 - 021-L Minecraft (1/12 22:00), 022 Sonic y 023-L Bowser (2/12): ver el campo "comment" de metadatos/02X.json
+
+## Comentarios (14/12/2026)
+No se pudieron publicar ni fijar: el PC del dueño (navegador integrado) se desconectó. Siguen pendientes los de todos los Shorts públicos que no tengan comentario del canal (ver secciones anteriores y `metadatos/0XX.json`): en Studio, 14/12, tenían 0 comentarios Minecraft gato (021-L), Fortnite (019-L), Pikachu (017-L), Creeper (016), Street Fighter (010r), Silent Hill (013r), Zelda (012r) y GTA 6 Part 3 (015-L).
